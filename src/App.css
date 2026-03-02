@@ -1,0 +1,81 @@
+body{
+  background-color: #898989;
+}
+h1{
+  font-size: 30px;
+  font-weight: bold;
+  color: white;
+  margin-top: 40px;
+  margin-bottom: 40px;
+  height: 60px;
+  background-color: #333333;
+  text-align: center;
+  line-height: 60px;
+}
+
+.footer{
+  margin-top: 40px;
+  margin-bottom: 40px;
+  height: 60px;
+  background-color: #dddddd;
+  text-align: center;
+  line-height: 60px;
+  color: black;
+}
+.container{
+ width: 1024px;
+ background-color: white;
+ margin: 0 auto;
+}
+.jobs{
+  display: flex;
+  flex-wrap: wrap;
+  gap:20px;
+  justify-content: space-around;
+  padding: 0 70px;
+}
+.red{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 10px solid red;
+  width: 218px;
+  height: 218px;
+  padding: 10px;
+}
+.blue{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 10px solid blue;
+  width: 218px;
+  height: 218px;
+   padding: 10px;
+}
+.yellow{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 10px solid rgb(252, 252, 70);
+  width: 218px;
+  height: 218px;
+   padding: 10px;
+}
+.green{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 10px solid green;
+  width: 218px;
+  height: 218px;
+   padding: 10px;
+}
+.orange{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border: 10px solid orange;
+  width: 218px;
+  height: 218px;
+   padding: 10px;
+}
