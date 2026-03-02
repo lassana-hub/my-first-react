@@ -79,3 +79,6 @@ h1{
   height: 218px;
    padding: 10px;
 }
+strong{
+  font-weight: bold;
+}
