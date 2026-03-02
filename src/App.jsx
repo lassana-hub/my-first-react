@@ -9,14 +9,11 @@ function App() {
     <div className="container">
       <Header title="The Job Board" />
       <div className="jobs">
-      <Jobs />
-      </div> 
+        <Jobs />
+      </div>
       <Footer className="footer" />
-   
     </div>
   );
-
-
 }
 
 export default App;
